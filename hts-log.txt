@@ -1,0 +1,15 @@
+HTTrack3.49-2+htsswf+htsjava launched on Fri, 16 Jan 2026 13:32:43 at http://guia.lancheirapratica.com/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -WC2%P%s%u%I0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "pt_BR, en, *" http://guia.lancheirapratica.com/ -O1 "C:\Meus Sites\lancheira" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+13:32:43	Warning: 	Permanent Redirect for guia.lancheirapratica.com/robots.txt
+13:32:43	Warning: 	Redirected link is identical because of 'URL Hack' option: guia.lancheirapratica.com/robots.txt and https://guia.lancheirapratica.com/robots.txt
+13:32:43	Warning: 	Warning moved treated for guia.lancheirapratica.com/robots.txt (real one is https://guia.lancheirapratica.com/robots.txt)
+13:32:43	Warning: 	Permanent Redirect for guia.lancheirapratica.com/
+13:32:43	Warning: 	Redirected link is identical because of 'URL Hack' option: guia.lancheirapratica.com/ and https://guia.lancheirapratica.com/
+13:32:43	Warning: 	File has moved from guia.lancheirapratica.com/ to https://guia.lancheirapratica.com/
+13:32:43	Warning: 	No data seems to have been transferred during this session! : restoring previous one!

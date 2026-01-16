@@ -1,0 +1,3 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+13:32:43	14/-1	---M--	308	error ('Permanent%20Redirect')	text/plain		http://guia.lancheirapratica.com/robots.txt		(from )
+13:32:43	14/-1	---M--	308	error ('Permanent%20Redirect')	text/plain		http://guia.lancheirapratica.com/	C:/Meus%20Sites/lancheira/guia.lancheirapratica.com/index.html	(from )
